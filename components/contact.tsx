@@ -22,7 +22,7 @@ export default function Contact() {
                 href="mailto:ashas43642@gmail.com"
                 className="w-fit transition hover:text-white"
               >
-                ashas43642@.com
+                ashas43642@gmail.com
               </a>
               <a
                 href="https://github.com/Palak11-19"

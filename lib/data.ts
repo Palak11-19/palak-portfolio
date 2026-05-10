@@ -43,3 +43,12 @@ export const navLinks = [
     { value: "MCA", label: "Current Education" },
     { value: "Frontend", label: "Core Focus" },
   ];
+
+  export const experiences = [
+    {
+      title: "Frontend Intern",
+      company: "XYZ Company",
+      duration: "2025",
+      description: "Worked on React and Next.js"
+    }
+  ];
